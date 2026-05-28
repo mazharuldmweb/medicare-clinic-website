@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediCare Clinic – Dr. Rahim & Associates</title>
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <!-- Bootstrap 5 -->
+    <link rel="stylesheet" href="src/bootstrap.min.css">
+    <link rel="stylesheet" href="src/output.css">
+    <link rel="stylesheet" href="src/input.css">
+</head>
+
+<body>
+
+    <!-- TOPBAR -->
+    <div class="topbar d-none d-md-block">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <div class="d-flex gap-4 text-white-50">
+                    <span><i class="bi bi-clock me-1"></i> Mon–Sat: 8:00 AM – 8:00 PM &nbsp;|&nbsp; Emergency:
+                        24/7</span>
+                </div>
+                <div class="d-flex gap-4">
+                    <a href="tel:+8801700000000"><i class="bi bi-telephone-fill me-1"></i>+880 1700-000000</a>
+                    <a href="mailto:info@medicare.com"><i class="bi bi-envelope-fill me-1"></i>info@medicare.com</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg main-nav sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <div class="d-flex align-items-center gap-2">
+                    <div class="bg-blue-600 rounded-xl p-2 flex items-center justify-center"
+                        style="background:var(--blue);border-radius:10px;padding:8px 10px;">
+                        <i class="bi bi-heart-pulse-fill text-white" style="color:#fff;font-size:1.3rem;"></i>
+                    </div>
+                    <div class="navbar-brand-text">
+                        MediCare
+                        <span>Dr. Rahim & Associates</span>
+                    </div>
+                </div>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <i class="bi bi-list fs-4" style="color:var(--blue)"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav mx-auto gap-1">
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="#doctors">Doctors</a></li>
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="#appointment">Appointment</a></li>
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="#testimonials">Reviews</a></li>
+                    <li class="nav-item"><a class="nav-link nav-link-custom" href="#contact">Contact</a></li>
+                </ul>
+                <a href="#appointment" class="btn-appt nav-link">📅 Book Appointment</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home" class="hero-section">
+        <div class="container position-relative" style="z-index:2">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <div class="hero-badge"><i class="bi bi-patch-check-fill"></i> Trusted Healthcare Since 2005</div>
+                    <h1 class="hero-title">
+                        Your Health,<br />
+                        Our <em>Priority</em><br />
+                        Always.
+                    </h1>
+                    <p class="hero-desc">Expert medical care with compassion. MediCare Clinic brings together
+                        experienced specialists to provide comprehensive healthcare for you and your family.</p>
+                    <div class="d-flex flex-wrap gap-3 mb-5">
+                        <a href="#appointment" class="btn-hero-white">📅 Book Appointment</a>
+                        <a href="#doctors" class="btn-hero-outline">Meet Our Doctors</a>
+                    </div>
+                    <div class="row g-3">
+                        <div class="col-4">
+                            <div class="hero-stat">
+                                <div class="num">15+</div>
+                                <div class="lbl">Specialists</div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="hero-stat">
+                                <div class="num">50K+</div>
+                                <div class="lbl">Patients</div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="hero-stat">
+                                <div class="num">20yr</div>
+                                <div class="lbl">Experience</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-img-card">
+                        <img src="images/Doctor.jpg"
+                            alt="Doctor" />
+                        <div class="hero-availability">
+                            <div class="avail-dot"></div>
+                            <div>
+                                <div class="avail-text">Doctor Available Now</div>
+                                <div class="avail-sub">Next slot: Today at 3:00 PM</div>
+                            </div>
+                            <a href="#appointment" class="ms-auto btn-hero-white py-2 px-3"
+                                style="font-size:0.72rem; white-space:nowrap;">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUICK BAR -->
+    <div class="quick-bar">
+        <div class="container">
+            <div class="row g-0 divide-x">
+                <div class="col-6 col-md-3 border-end">
+                    <div class="quick-item px-3">
+                        <div class="quick-icon" style="background:#dbeafe"><i class="bi bi-telephone-fill"
+                                style="color:var(--blue)"></i></div>
+                        <div>
+                            <div class="quick-label">Emergency</div>
+                            <div class="quick-val">+880 1700-000000</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 border-end">
+                    <div class="quick-item px-3">
+                        <div class="quick-icon" style="background:#dcfce7"><i class="bi bi-clock-fill"
+                                style="color:#16a34a"></i></div>
+                        <div>
+                            <div class="quick-label">Working Hours</div>
+                            <div class="quick-val">8:00 AM – 8:00 PM</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 border-end">
+                    <div class="quick-item px-3">
+                        <div class="quick-icon" style="background:#fef3c7"><i class="bi bi-geo-alt-fill"
+                                style="color:#d97706"></i></div>
+                        <div>
+                            <div class="quick-label">Location</div>
+                            <div class="quick-val">Dhanmondi, Dhaka</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="quick-item px-3">
+                        <div class="quick-icon" style="background:#ede9fe"><i class="bi bi-chat-dots-fill"
+                                style="color:#7c3aed"></i></div>
+                        <div>
+                            <div class="quick-label">Online Consult</div>
+                            <div class="quick-val">Available 24/7</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section id="services" class="py-5"
+        style="background:#f8fafc; padding-top:90px!important; padding-bottom:90px!important;">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="sec-eyebrow" style="color:var(--blue)">What We Offer</span>
+                <h2 class="sec-title">Our Medical <span style="color:var(--blue)">Services</span></h2>
+                <div class="divider-blue mx-auto"></div>
+                <p class="sec-desc mx-auto" style="max-width:520px">Comprehensive healthcare services delivered by
+                    experienced specialists using the latest medical technology.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon-wrap"><i class="bi bi-heart-pulse-fill"></i></div>
+                        <div class="service-name">Cardiology</div>
+                        <p class="service-desc">Advanced heart care including ECG, echocardiogram, stress tests and
+                            complete cardiac consultations.</p>
+                        <a href="#appointment" class="service-link">Book Appointment <i
+                                class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon-wrap"><i class="bi bi-lungs-fill"></i></div>
+                        <div class="service-name">General Medicine</div>
+                        <p class="service-desc">Complete general health checkups, chronic disease management,
+                            vaccinations and preventive care.</p>
+                        <a href="#appointment" class="service-link">Book Appointment <i
+                                class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon-wrap"><i class="bi bi-person-heart"></i></div>
+                        <div class="service-name">Pediatrics</div>
+                        <p class="service-desc">Specialized child healthcare from newborns to teenagers — growth
+                            monitoring, vaccinations and treatment.</p>
+                        <a href="#appointment" class="service-link">Book Appointment <i
+                                class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon-wrap"><i class="bi bi-eye-fill"></i></div>
+                        <div class="service-name">Ophthalmology</div>
+                        <p class="service-desc">Complete eye examinations, vision correction, cataract screening and
+                            advanced retinal care.</p>
+                        <a href="#appointment" class="service-link">Book Appointment <i
+                                class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon-wrap"><i class="bi bi-bandaid-fill"></i></div>
+                        <div class="service-name">Orthopedics</div>
+                        <p class="service-desc">Bone, joint and muscle care — fractures, arthritis treatment,
+                            physiotherapy and sports injuries.</p>
+                        <a href="#appointment" class="service-link">Book Appointment <i
+                                class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon-wrap"><i class="bi bi-capsule-pill"></i></div>
+                        <div class="service-name">Diagnostic Lab</div>
+                        <p class="service-desc">Full pathology, blood tests, X-ray, ultrasound and MRI with same-day
+                            reports available.</p>
+                        <a href="#appointment" class="service-link">Book Appointment <i
+                                class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DOCTORS -->
+    <section id="doctors" class="py-5"
+        style="padding-top:90px!important; padding-bottom:90px!important; background:#fff;">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="sec-eyebrow" style="color:var(--blue)">Expert Team</span>
+                <h2 class="sec-title">Meet Our <span style="color:var(--blue)">Doctors</span></h2>
+                <div class="divider-blue mx-auto"></div>
+                <p class="sec-desc mx-auto" style="max-width:500px">Our team of highly qualified and experienced medical
+                    specialists are dedicated to your health and wellbeing.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="doctor-card">
+                        <div class="doctor-img-wrap">
+                            <img src="images/Dr. Rahim.jpg"
+                                alt="Dr. Rahim" />
+                            <span class="doctor-specialty">Cardiology</span>
+                        </div>
+                        <div class="doctor-body">
+                            <div class="doctor-name">Dr. Abdul Rahim</div>
+                            <div class="doctor-deg">MBBS, FCPS (Cardiology) · Senior Consultant</div>
+                            <div class="doctor-info">
+                                <span class="doctor-info-item"><i class="bi bi-award-fill"></i> 18 yrs exp</span>
+                                <span class="doctor-info-item"><i class="bi bi-star-fill"></i> 4.9 rating</span>
+                            </div>
+                            <a href="#appointment" class="btn-doctor">Book Appointment</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="doctor-card">
+                        <div class="doctor-img-wrap">
+                            <img src="images/Dr. Fatema.jpg"
+                                alt="Dr. Fatema" />
+                            <span class="doctor-specialty">Pediatrics</span>
+                        </div>
+                        <div class="doctor-body">
+                            <div class="doctor-name">Dr. Fatema Khanam</div>
+                            <div class="doctor-deg">MBBS, MD (Pediatrics) · Consultant</div>
+                            <div class="doctor-info">
+                                <span class="doctor-info-item"><i class="bi bi-award-fill"></i> 12 yrs exp</span>
+                                <span class="doctor-info-item"><i class="bi bi-star-fill"></i> 4.8 rating</span>
+                            </div>
+                            <a href="#appointment" class="btn-doctor">Book Appointment</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="doctor-card">
+                        <div class="doctor-img-wrap">
+                            <img src="images/Dr. Karim.jpg"
+                                alt="Dr. Karim" />
+                            <span class="doctor-specialty">Orthopedics</span>
+                        </div>
+                        <div class="doctor-body">
+                            <div class="doctor-name">Dr. Rezaul Karim</div>
+                            <div class="doctor-deg">MBBS, MS (Orthopedics) · Consultant</div>
+                            <div class="doctor-info">
+                                <span class="doctor-info-item"><i class="bi bi-award-fill"></i> 14 yrs exp</span>
+                                <span class="doctor-info-item"><i class="bi bi-star-fill"></i> 4.9 rating</span>
+                            </div>
+                            <a href="#appointment" class="btn-doctor">Book Appointment</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="doctor-card">
+                        <div class="doctor-img-wrap">
+                            <img src="images/Dr. Nadia.jpg"
+                                alt="Dr. Nadia" />
+                            <span class="doctor-specialty">General Medicine</span>
+                        </div>
+                        <div class="doctor-body">
+                            <div class="doctor-name">Dr. Nadia Islam</div>
+                            <div class="doctor-deg">MBBS, FCPS (Medicine) · Senior Consultant</div>
+                            <div class="doctor-info">
+                                <span class="doctor-info-item"><i class="bi bi-award-fill"></i> 10 yrs exp</span>
+                                <span class="doctor-info-item"><i class="bi bi-star-fill"></i> 4.7 rating</span>
+                            </div>
+                            <a href="#appointment" class="btn-doctor">Book Appointment</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY US -->
+    <section style="background:#f8fafc; padding:90px 0;">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="sec-eyebrow" style="color:var(--blue)">Why Choose Us</span>
+                <h2 class="sec-title">Trusted by <span style="color:var(--blue)">50,000+</span> Patients</h2>
+                <div class="divider-blue mx-auto"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-6 col-lg-3">
+                    <div class="why-card">
+                        <span class="why-icon">🏆</span>
+                        <div class="why-title">Award Winning</div>
+                        <p class="why-desc">Recognized as Bangladesh's Best Clinic 3 years in a row by the Medical
+                            Association.</p>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="why-card">
+                        <span class="why-icon">🔬</span>
+                        <div class="why-title">Advanced Technology</div>
+                        <p class="why-desc">Equipped with the latest diagnostic and treatment technology for precise,
+                            accurate care.</p>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="why-card">
+                        <span class="why-icon">💊</span>
+                        <div class="why-title">In-House Pharmacy</div>
+                        <p class="why-desc">Fully stocked pharmacy on-site with genuine medicines at affordable prices.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="why-card">
+                        <span class="why-icon">🚑</span>
+                        <div class="why-title">24/7 Emergency</div>
+                        <p class="why-desc">Round-the-clock emergency services with experienced doctors always on
+                            standby.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- APPOINTMENT FORM -->
+    <section id="appointment" class="appt-section py-5"
+        style="padding-top:90px!important; padding-bottom:90px!important;">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-5 text-white">
+                    <span class="sec-eyebrow" style="color:#86efac">Schedule a Visit</span>
+                    <h2 class="sec-title" style="color:#fff; font-size:2.4rem;">Book Your <em
+                            style="color:#86efac">Appointment</em> Today</h2>
+                    <div style="width:48px;height:3px;background:#86efac;border-radius:2px;margin-bottom:20px;"></div>
+                    <p style="color:rgba(255,255,255,0.75); font-size:0.9rem; line-height:1.9; margin-bottom:32px;">Fill
+                        in the form and our team will confirm your appointment within 2 hours. Walk-ins are also welcome
+                        during clinic hours.</p>
+                    <div class="d-flex flex-column gap-3">
+                        <div class="d-flex align-items-center gap-3">
+                            <div
+                                style="width:40px;height:40px;background:rgba(255,255,255,0.1);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                                <i class="bi bi-check-circle-fill" style="color:#86efac"></i>
+                            </div>
+                            <span style="color:rgba(255,255,255,0.85);font-size:0.85rem;">Same-day appointments
+                                available</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3">
+                            <div
+                                style="width:40px;height:40px;background:rgba(255,255,255,0.1);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                                <i class="bi bi-check-circle-fill" style="color:#86efac"></i>
+                            </div>
+                            <span style="color:rgba(255,255,255,0.85);font-size:0.85rem;">Online & in-person
+                                consultations</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3">
+                            <div
+                                style="width:40px;height:40px;background:rgba(255,255,255,0.1);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                                <i class="bi bi-check-circle-fill" style="color:#86efac"></i>
+                            </div>
+                            <span style="color:rgba(255,255,255,0.85);font-size:0.85rem;">Insurance & cash payments
+                                accepted</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="appt-form">
+                        <h4 style="font-size:1.3rem; margin-bottom:24px; color:var(--text)">Patient Appointment Form
+                        </h4>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label-custom">Full Name</label>
+                                <input type="text" class="form-control form-control-custom"
+                                    placeholder="Your full name" />
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label-custom">Phone Number</label>
+                                <input type="tel" class="form-control form-control-custom"
+                                    placeholder="+880 1XXX-XXXXXX" />
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label-custom">Email Address</label>
+                                <input type="email" class="form-control form-control-custom"
+                                    placeholder="your@email.com" />
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label-custom">Date of Birth</label>
+                                <input type="date" class="form-control form-control-custom" />
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label-custom">Department</label>
+                                <select class="form-control form-control-custom">
+                                    <option>Select Department</option>
+                                    <option>Cardiology</option>
+                                    <option>General Medicine</option>
+                                    <option>Pediatrics</option>
+                                    <option>Orthopedics</option>
+                                    <option>Ophthalmology</option>
+                                    <option>Diagnostic Lab</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label-custom">Preferred Doctor</label>
+                                <select class="form-control form-control-custom">
+                                    <option>Any Available Doctor</option>
+                                    <option>Dr. Abdul Rahim</option>
+                                    <option>Dr. Fatema Khanam</option>
+                                    <option>Dr. Rezaul Karim</option>
+                                    <option>Dr. Nadia Islam</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label-custom">Appointment Date</label>
+                                <input type="date" class="form-control form-control-custom" />
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label-custom">Preferred Time</label>
+                                <select class="form-control form-control-custom">
+                                    <option>Select Time</option>
+                                    <option>8:00 AM – 10:00 AM</option>
+                                    <option>10:00 AM – 12:00 PM</option>
+                                    <option>12:00 PM – 2:00 PM</option>
+                                    <option>2:00 PM – 4:00 PM</option>
+                                    <option>4:00 PM – 6:00 PM</option>
+                                    <option>6:00 PM – 8:00 PM</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label-custom">Problem / Symptoms</label>
+                                <textarea class="form-control form-control-custom" rows="3"
+                                    placeholder="Briefly describe your symptoms or reason for visit..."></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button class="btn-submit">📅 Confirm Appointment</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" style="padding:90px 0; background:#fff;">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="sec-eyebrow" style="color:var(--blue)">Patient Reviews</span>
+                <h2 class="sec-title">What Patients <span style="color:var(--blue)">Say</span></h2>
+                <div class="divider-blue mx-auto"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="testi-card">
+                        <div class="testi-stars">★★★★★</div>
+                        <p class="testi-text">"Dr. Rahim is exceptional. He took the time to explain everything clearly
+                            and the treatment was highly effective. MediCare is truly the best clinic in Dhaka."</p>
+                        <div class="testi-author">
+                            <img class="testi-avatar"
+                                src="images/Patient.jpg"
+                                alt="Patient" />
+                            <div>
+                                <div class="testi-name">Md. Shahadat Hossain</div>
+                                <div class="testi-tag">Cardiac Patient · Mirpur</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testi-card">
+                        <div class="testi-stars">★★★★★</div>
+                        <p class="testi-text">"Dr. Fatema is amazing with children. My son was so scared but she made
+                            him feel completely comfortable. The entire staff is so warm and professional."</p>
+                        <div class="testi-author">
+                            <img class="testi-avatar"
+                                src="images/Patient.png"
+                                alt="Patient" />
+                            <div>
+                                <div class="testi-name">Rashida Begum</div>
+                                <div class="testi-tag">Pediatric Patient · Uttara</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testi-card">
+                        <div class="testi-stars">★★★★★</div>
+                        <p class="testi-text">"The diagnostic lab is top-notch and reports are ready same day. The
+                            online appointment system is very convenient. Highly recommend this clinic."</p>
+                        <div class="testi-author">
+                            <img class="testi-avatar"
+                                src="images/Patient01.jpg"
+                                alt="Patient" />
+                            <div>
+                                <div class="testi-name">Karim Uddin</div>
+                                <div class="testi-tag">Regular Patient · Dhanmondi</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <div class="d-flex align-items-center gap-2 mb-2">
+                        <div style="background:var(--blue);border-radius:10px;padding:8px 10px;">
+                            <i class="bi bi-heart-pulse-fill text-white" style="color:#fff;font-size:1.2rem;"></i>
+                        </div>
+                        <div class="footer-brand">MediCare</div>
+                    </div>
+                    <div class="footer-tagline">Dr. Rahim & Associates · Est. 2005</div>
+                    <p class="footer-desc">Providing compassionate, expert healthcare to the people of Bangladesh for
+                        over 20 years. Your health is our highest calling.</p>
+                    <div class="d-flex gap-2 mt-4">
+                        <a href="#" class="social-btn"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-btn"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-btn"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="social-btn"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <div class="footer-heading">Services</div>
+                    <ul class="footer-list">
+                        <li><a href="#"><i class="bi bi-chevron-right"></i>Cardiology</a></li>
+                        <li><a href="#"><i class="bi bi-chevron-right"></i>General Medicine</a></li>
+                        <li><a href="#"><i class="bi bi-chevron-right"></i>Pediatrics</a></li>
+                        <li><a href="#"><i class="bi bi-chevron-right"></i>Orthopedics</a></li>
+                        <li><a href="#"><i class="bi bi-chevron-right"></i>Diagnostic Lab</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <div class="footer-heading">Quick Links</div>
+                    <ul class="footer-list">
+                        <li><a href="#home"><i class="bi bi-chevron-right"></i>Home</a></li>
+                        <li><a href="#doctors"><i class="bi bi-chevron-right"></i>Our Doctors</a></li>
+                        <li><a href="#appointment"><i class="bi bi-chevron-right"></i>Appointment</a></li>
+                        <li><a href="#testimonials"><i class="bi bi-chevron-right"></i>Reviews</a></li>
+                        <li><a href="#contact"><i class="bi bi-chevron-right"></i>Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-heading">Contact & Hours</div>
+                    <div class="footer-contact-item"><i class="bi bi-geo-alt-fill"></i>House 45, Road 12, Dhanmondi,
+                        Dhaka 1205</div>
+                    <div class="footer-contact-item"><i class="bi bi-telephone-fill"></i>+880 1700-000000 (Emergency
+                        24/7)</div>
+                    <div class="footer-contact-item"><i class="bi bi-envelope-fill"></i>info@medicareclinic.com</div>
+                    <div class="footer-contact-item"><i class="bi bi-clock-fill"></i>Mon–Sat: 8:00 AM – 8:00
+                        PM<br /><span style="margin-left:22px">Sunday: 10:00 AM – 4:00 PM</span></div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom mt-5">
+            <div class="container d-flex justify-content-between flex-wrap gap-2">
+                <span>© 2025 MediCare Clinic – Dr. Rahim & Associates. All rights reserved.</span>
+                <span>Made with ❤️ in Bangladesh</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="js/bootstrap.bundle.js"></script>
+</body>
+
+</html>
